@@ -1,0 +1,21 @@
+# 万能格式转换工具 + PDF 工具箱 · Python 依赖
+# 安装：install.bat 会自动创建 .venv 并安装以下依赖；也可手动 pip install -r requirements.txt
+
+# --- 核心：格式转换 + PDF 处理 ---
+pymupdf>=2.0
+pymupdf4llm>=2.0
+Pillow>=11.0
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
+Markdown>=3.5
+pypandoc_binary>=1.13
+imageio-ffmpeg>=0.5
+
+# --- 本机 Office 原生导出（Word / Excel / PowerPoint -> PDF，仅 Windows）---
+pywin32>=308; sys_platform == "win32"
+
+# --- 离线 OCR（扫描件文字识别，RapidOCR）---
+rapidocr-onnxruntime>=1.2
+opencv-python>=4.8
+onnxruntime>=1.16

@@ -1,0 +1,16 @@
+# 运行时（虚拟环境、缓存、转换产物）
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# 程序运行时生成的工作目录（上传缓存、结果、缩略图）
+workspace/
+plugins/format-converter/workspace/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.lnk
+.idea/
+.vscode/
