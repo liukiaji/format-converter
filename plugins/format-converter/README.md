@@ -20,6 +20,8 @@ WorkBuddy 插件：把文档、表格、演示、图片、音频、视频互相�
 /reload-plugins
 ```
 
+如果提示找不到市场或插件，先 `/plugin marketplace list` 查看市场注册名（可能是 `liukiaji-tools` 或仓库名），再 `/plugin install format-converter@<市场名>`。
+
 然后在仓库根目录运行一次 `install.bat`（Windows），或在已装好依赖的 Python 环境下设置 `FC_PYTHON` 指向该 `python.exe`。
 
 ## 图形界面（推荐）

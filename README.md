@@ -90,7 +90,8 @@ py -3.12 -m venv .venv
    /reload-plugins
    ```
 
-   （如果 WorkBuddy 桌面端插件管理支持“添加自定义市场”，填 `liukiaji/format-converter` 或仓库地址即可。）
+   > 如果提示找不到市场或插件，先运行 `/plugin marketplace list` 查看市场实际注册名（可能是 `liukiaji-tools` 或仓库名 `format-converter`），再执行 `/plugin install format-converter@<市场名>`。
+   > 如果 WorkBuddy 桌面端插件管理支持“添加自定义市场”，填 `liukiaji/format-converter` 或仓库地址即可。
 3. 之后在对话里直接说人话：
 
    - 「把桌面上的报告.docx 转成 PDF」
